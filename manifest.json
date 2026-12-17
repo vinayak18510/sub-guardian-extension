@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "SubGuardian — Free Trial & Subscription Watcher",
+  "version": "1.0.0",
+  "description": "Never get charged for an unwanted free trial again. Track subscriptions and get smart renewal alerts.",
+  "permissions": [
+    "storage",
+    "alarms",
+    "notifications"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

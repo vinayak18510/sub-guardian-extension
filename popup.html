@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SubGuardian</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00f0ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                <span>SubGuardian</span>
+            </div>
+            <div class="spend-badge">
+                <span id="totalSpend">$0.00</span>/mo
+            </div>
+        </header>
+
+        <!-- Add Form -->
+        <div class="add-card">
+            <h3>Track New Trial / Sub</h3>
+            <form id="subForm">
+                <div class="input-row">
+                    <input type="text" id="serviceName" placeholder="Service (e.g. Netflix)" required>
+                    <input type="number" id="serviceCost" placeholder="Cost ($)" step="0.01" required>
+                </div>
+                <div class="input-row">
+                    <div class="date-group">
+                        <label>Renewal / Expiry Date</label>
+                        <input type="date" id="expiryDate" required>
+                    </div>
+                </div>
+                <button type="submit" class="add-btn">Add Guardian Watch</button>
+            </form>
+        </div>
+
+        <!-- Subscriptions List -->
+        <div class="list-section">
+            <h3>Active Subscriptions & Trials</h3>
+            <div id="subList" class="sub-list">
+                <!-- Dynamic items inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
